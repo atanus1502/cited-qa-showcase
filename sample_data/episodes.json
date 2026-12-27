@@ -1,0 +1,109 @@
+{
+  "note": "Invented for this demo. No real show, person or business.",
+  "episodes": [
+    {
+      "id": "ep-001",
+      "show": "The Corner Shop Hour",
+      "title": "Opening a second bakery",
+      "published": "2026-03-04",
+      "passages": [
+        {
+          "start": 0,
+          "end": 24,
+          "lines": [
+            {
+              "start": 0,
+              "text": "Welcome back to the show."
+            },
+            {
+              "start": 12,
+              "text": "Today we are talking about opening a second bakery."
+            }
+          ]
+        },
+        {
+          "start": 24,
+          "end": 60,
+          "lines": [
+            {
+              "start": 24,
+              "text": "The biggest surprise was flour."
+            },
+            {
+              "start": 36,
+              "text": "Flour costs rose eighteen percent in one year,"
+            },
+            {
+              "start": 48,
+              "text": "so we moved to a six month contract with the mill."
+            }
+          ]
+        },
+        {
+          "start": 60,
+          "end": 84,
+          "lines": [
+            {
+              "start": 60,
+              "text": "We hired two people for the new shop."
+            },
+            {
+              "start": 72,
+              "text": "Training took five weeks, not the two we had planned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep-002",
+      "show": "The Corner Shop Hour",
+      "title": "Why the delivery van had to go",
+      "published": "2026-06-17",
+      "passages": [
+        {
+          "start": 0,
+          "end": 24,
+          "lines": [
+            {
+              "start": 0,
+              "text": "This week, the story of the delivery van."
+            },
+            {
+              "start": 12,
+              "text": "We sold it in May."
+            }
+          ]
+        },
+        {
+          "start": 24,
+          "end": 48,
+          "lines": [
+            {
+              "start": 24,
+              "text": "Repairs were costing more than the deliveries earned,"
+            },
+            {
+              "start": 36,
+              "text": "so a local courier now handles every order."
+            }
+          ]
+        },
+        {
+          "start": 48,
+          "end": 72,
+          "lines": [
+            {
+              "start": 48,
+              "text": "Customers did not complain."
+            },
+            {
+              "start": 60,
+              "text": "Late deliveries actually fell after the change."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
